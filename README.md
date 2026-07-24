@@ -6,7 +6,7 @@ Project 3 of my data analyst internship at DecodeLabs. After cleaning the data i
 
 Use SQL to pull revenue, payment, product, and customer insights from raw order data.
 
-![Dataset Preview](screenshots/dataset_preview.png)
+![Dataset Preview](dataset_preview.png)
 
 ## Tools
 
@@ -25,7 +25,7 @@ The same 1,200-row e-commerce order dataset used in Projects 1 and 2, loaded int
 
 Total Revenue: $988,365.75 | Average Order Value: $1,040.38 | Total Items Sold: 2,776
 
-![Revenue Summary](screenshots/revenue_summary.png)
+![Revenue Summary](revenue_summary.png)
 
 **Revenue by payment method**
 
@@ -37,7 +37,7 @@ Total Revenue: $988,365.75 | Average Order Value: $1,040.38 | Total Items Sold: 
 | Gift Card | 230 | $246,323.92 |
 | Debit Card | 232 | $232,361.18 |
 
-![Payment Method Breakdown](screenshots/payment_method_breakdown.png)
+![Payment Method Breakdown](payment_method_breakdown.png)
 
 Online has the most orders, but Credit Card brings in more total revenue — those orders tend to be bigger on average.
 
@@ -51,7 +51,7 @@ Online has the most orders, but Credit Card brings in more total revenue — tho
 | Chair | 133 | 420 | $146,959.13 |
 | Monitor | 128 | 378 | $138,593.97 |
 
-![Product Performance](screenshots/product_performance.png)
+![Product Performance](product_performance.png)
 
 Printers lead in both orders and revenue, though all five products are fairly close — no single item is dominating sales.
 
@@ -65,7 +65,7 @@ Printers lead in both orders and revenue, though all five products are fairly cl
 | C16775 | $3,353.75 |
 | C65986 | $3,352.40 |
 
-![Top Customers](screenshots/top_customers.png)
+![Top Customers](top_customers.png)
 
 ## How to Reproduce
 
