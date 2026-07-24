@@ -16,8 +16,8 @@ MySQL Workbench, MySQL 8.0
 
 The same 1,200-row e-commerce order dataset used in Projects 1 and 2, loaded into MySQL as the `Task 1` table.
 
-- `data/dataset_task1.csv` — the dataset
-- `sql/project3_analysis.sql` — all queries used in this analysis
+- `dataset_task1.csv` — the dataset
+- `project3_analysis.sql` — all queries used in this analysis
 
 ## Key Findings
 
